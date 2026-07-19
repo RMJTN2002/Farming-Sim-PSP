@@ -1,0 +1,135 @@
+-------------- Python-PSP started Sun May 24 19:57:03 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Error - could not open script.py
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun May 24 19:57:09 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Error - could not open script.py
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun May 24 19:59:34 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Error - could not open script.py
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun May 24 19:59:37 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Error - could not open script.py
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun May 24 19:59:38 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Error - could not open script.py
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun May 24 20:03:28 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Error - could not open script.py
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun May 24 20:03:41 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Error - could not open script.py
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Mon May 25 17:13:47 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Traceback (most recent call last):
+  File "script.py", line 133, in <module>
+    main()
+  File "script.py", line 124, in main
+    font = psp2d.Font("font.png")
+IOError: Could not open file
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Mon May 25 19:37:56 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Traceback (most recent call last):
+  File "script.py", line 2, in <module>
+    import random
+ImportError: No module named random
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Mon May 25 19:38:05 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Traceback (most recent call last):
+  File "script.py", line 2, in <module>
+    import random
+ImportError: No module named random
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Mon May 25 19:50:53 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Traceback (most recent call last):
+  File "script.py", line 3, in <module>
+    from script.state_manager import StateManager
+ImportError: No module named script.state_manager
+--------------------------------------------------------------------------------

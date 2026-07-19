@@ -1,0 +1,29 @@
+--- New Local BGM Test Execution ---
+Init Fail: function takes exactly 1 argument (0 given)
+Load Fail: Could not open file.
+[play(1)] function takes exactly 0 arguments (1 given)
+[play(True)] function takes exactly 0 arguments (1 given)
+--- New Local BGM Test Execution ---
+Init Fail: function takes exactly 1 argument (0 given)
+Load Fail: Could not open file.
+[play(1)] function takes exactly 0 arguments (1 given)
+[play(True)] function takes exactly 0 arguments (1 given)
+--- New Local BGM Test Execution ---
+Init Fail: function takes exactly 1 argument (0 given)
+Load Fail: Could not open file.
+--- New Local BGM Test Execution ---
+Init Fail: function takes exactly 1 argument (0 given)
+[play(1)] function takes exactly 0 arguments (1 given)
+[play(True)] function takes exactly 0 arguments (1 given)
+--- New Local BGM Test Execution ---
+--- New Local BGM Test Execution ---
+--- New Local BGM Test Execution ---
+--- New Local BGM Test Execution ---
+--- New Local BGM Test Execution ---
+--- Stage 1 bisection test ---
+Game object construction failed: global name 'HarvestCraftFluid' is not defined
+--- Stage 1 bisection test ---
+Game object construction failed: global name 'HarvestCraftFluid' is not defined
+--- Stage 1 bisection test ---
+--- Stage 1 bisection test ---
+--- Stage 1 bisection test ---

@@ -1,0 +1,751 @@
+-------------- Python-PSP started Mon May 25 19:53:22 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Traceback (most recent call last):
+  File "script.py", line 3, in <module>
+    from script.state_manager import StateManager
+ImportError: No module named script.state_manager
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Mon May 25 19:54:29 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Traceback (most recent call last):
+  File "script.py", line 2, in <module>
+    from state_manager import StateManager   # Cleaned up (removed script.)
+ImportError: No module named state_manager
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Tue Jun  2 21:03:38 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Traceback (most recent call last):
+  File "script.py", line 2, in <module>
+    from state_manager import StateManager   # Cleaned up (removed script.)
+ImportError: No module named state_manager
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Tue Jun  2 21:07:52 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Tue Jun  2 21:38:43 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 202
+    HP.
+      ^
+SyntaxError: invalid syntax
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Tue Jun  2 21:38:45 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 202
+    HP.
+      ^
+SyntaxError: invalid syntax
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Tue Jun  2 21:40:14 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Tue Jun  2 21:40:34 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Tue Jun  2 21:47:20 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Tue Jun  2 21:47:21 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Tue Jun  2 21:47:39 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Tue Jun  2 21:55:53 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Tue Jun  2 22:10:44 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jun 21 17:52:22 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Mon Jul  6 09:42:34 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 6
+SyntaxError: Non-ASCII character '\xe2' in file script.py on line 6, but no encoding declared; see http://www.python.org/peps/pep-0263.html for details
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Mon Jul  6 09:52:58 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Traceback (most recent call last):
+  File "script.py", line 2, in <module>
+    import random
+ImportError: No module named random
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Mon Jul  6 09:54:03 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Mon Jul  6 09:55:58 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Mon Jul  6 09:57:33 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Mon Jul  6 09:58:44 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Traceback (most recent call last):
+  File "script.py", line 2, in <module>
+    import random
+ImportError: No module named random
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Mon Jul  6 12:51:24 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Mon Jul  6 12:54:02 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Traceback (most recent call last):
+  File "script.py", line 10, in <module>
+    import os
+ImportError: No module named os
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Mon Jul  6 12:59:38 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Tue Jul  7 10:40:16 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Thu Jul  9 09:56:12 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Traceback (most recent call last):
+  File "script.py", line 9, in <module>
+    import random
+ImportError: No module named random
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Thu Jul  9 09:56:18 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Traceback (most recent call last):
+  File "script.py", line 9, in <module>
+    import random
+ImportError: No module named random
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Thu Jul  9 14:25:44 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Starting pspogg
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Thu Jul  9 14:27:01 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+Starting pspogg
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Thu Jul  9 15:49:08 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 945
+    f = open(fr"C:\Users\rmjtn\PycharmProjects\First_psp_game\script\bgm.wav", "a")
+                                                                            ^
+SyntaxError: invalid syntax
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Thu Jul  9 15:53:03 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 945
+    f = open(fr"C:\Users\rmjtn\PycharmProjects\First_psp_game\script\bgm.wav", "a")
+                                                                            ^
+SyntaxError: invalid syntax
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Thu Jul  9 22:12:04 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 797
+    screen.blit(self.art_player, 0, 0, 20, 26, int(self.px - self.camera_x), int(self.py - self.camera_y)), True)
+                                                                                                                ^
+SyntaxError: invalid syntax
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Fri Jul 10 15:46:52 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+-------------- Python-PSP started Fri Jul 10 15:47:37 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+-------------- Python-PSP started Fri Jul 10 16:00:13 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+-------------- Python-PSP started Fri Jul 10 16:00:25 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+-------------- Python-PSP started Fri Jul 10 16:01:11 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+-------------- Python-PSP started Fri Jul 10 16:01:30 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+-------------- Python-PSP started Fri Jul 10 16:02:53 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+-------------- Python-PSP started Fri Jul 10 16:13:40 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+-------------- Python-PSP started Fri Jul 10 16:14:02 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+-------------- Python-PSP started Fri Jul 10 16:14:41 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+-------------- Python-PSP started Fri Jul 10 16:17:56 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+-------------- Python-PSP started Fri Jul 10 16:19:17 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+-------------- Python-PSP started Fri Jul 10 16:19:38 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+-------------- Python-PSP started Fri Jul 10 16:19:44 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+-------------- Python-PSP started Fri Jul 10 16:20:59 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+-------------- Python-PSP started Sun Jul 19 15:55:21 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 934
+    pspmp3.load("bgm.mp3")
+    ^
+IndentationError: unexpected unindent
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 15:55:24 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 934
+    pspmp3.load("bgm.mp3")
+    ^
+IndentationError: unexpected unindent
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 15:56:47 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 109
+    pspmp3.load("bgm.mp3")
+    ^
+IndentationError: unexpected unindent
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 15:57:21 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 28
+    pspmp3.load("bgm.mp3")
+    ^
+IndentationError: unexpected unindent
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 15:57:25 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 28
+    pspmp3.load("bgm.mp3")
+    ^
+IndentationError: unexpected unindent
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 16:16:58 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 99
+    self.sound_cache = {'bgm.mp3'}
+                                 ^
+SyntaxError: invalid syntax
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 16:17:01 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 99
+    self.sound_cache = {'bgm.mp3'}
+                                 ^
+SyntaxError: invalid syntax
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 16:18:44 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 16:50:15 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 99
+    self.sound_cache = {'bgm.mp3'}
+                                 ^
+SyntaxError: invalid syntax
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 16:50:44 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 975
+    if __name__ == "__main__": main()p
+                                     ^
+SyntaxError: invalid syntax
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 16:51:50 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 98
+    self.sound_cache = {'bgm.mp3'}
+                                 ^
+SyntaxError: invalid syntax
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 17:08:54 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 18:16:07 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 99
+    self.sound_cache = {'bgm.mp3'}
+                                 ^
+SyntaxError: invalid syntax
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 18:16:08 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 99
+    self.sound_cache = {'bgm.mp3'}
+                                 ^
+SyntaxError: invalid syntax
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 18:19:11 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 99
+    self.sound_cache = {'bgm.mp3'}
+                                 ^
+SyntaxError: invalid syntax
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 18:25:55 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 99
+    self.sound_cache = {'bgm.mp3'}
+                                 ^
+SyntaxError: invalid syntax
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 18:28:52 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+  File "script.py", line 99
+    self.sound_cache = {'bgm.mp3'}
+                                 ^
+SyntaxError: invalid syntax
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 18:45:25 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
+-------------- Python-PSP started Sun Jul 19 18:45:39 2026
+
+Free memory: 1161984
+PyPSP running in: umd0:
+Could not find platform independent libraries <prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Search path: python.zip;ms0:/lib/python21.zip;ms0:/python/site-packages;ms0:/python
+
+'import site' failed; use -v for traceback
+--------------------------------------------------------------------------------
